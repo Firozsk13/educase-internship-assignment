@@ -1,0 +1,65 @@
+.parent {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  height: 812px;
+  width: 375px;
+  background-color: #F7F8F9;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+.empty {
+  flex: 1;
+}
+
+.heroSection {
+  height: 37%;
+  width: 100%;
+  font-family: sans-serif;
+  text-align: left;
+}
+
+.heroSection h1 {
+  color: #1d2226;
+}
+
+.heroSection p {
+  font-size: 18px;
+  color: #1d2226;
+  opacity: 0.6;
+  line-height: 28px;
+  margin-bottom: 35px;
+}
+
+button {
+  width: 90%;
+  padding: 12px 20px;
+  display: block;
+  margin: 15px auto;
+  font-size: 17px;
+  border: none;
+  border-radius: 8px;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+
+.btn1 {
+  color: #fff;
+  background-color: #6c25ff;
+}
+
+.btn2 {
+  color: #1d2226;
+  background-color: #6c25ff4b;
+}
